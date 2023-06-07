@@ -1,0 +1,1 @@
+hello our first game is picture horror the series the game is called picture horror but there is multiple game so its a series
